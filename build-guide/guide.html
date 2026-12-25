@@ -1,0 +1,257 @@
+<!doctype html><html><head><meta charset="utf-8"><title>MINI-DECK First Build Guide</title><style>@page { size: Letter; margin: 0.6in 0.65in 0.65in 0.65in; }
+body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 11pt; line-height: 1.42; color: #222; }
+h1 { color: #1F4E79; font-size: 24pt; margin: 0 0 4px 0; }
+h2 { color: #1F4E79; border-bottom: 2px solid #1F4E79; padding-bottom: 2px; margin-top: 18px; page-break-after: avoid; }
+h3 { color: #2E75B6; page-break-after: avoid; margin-bottom: 4px; }
+p, li { orphans: 3; widows: 3; }
+img { max-width: 100%; max-height: 4.2in; display: block; margin: 8px auto; object-fit: contain; page-break-inside: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0; page-break-inside: avoid; }
+th, td { border: 1px solid #999; padding: 4px 6px; vertical-align: top; }
+th { background: #D9E1F2; }
+pre { background: #f4f4f4; border: 1px solid #ccc; padding: 8px; font-size: 10pt; page-break-inside: avoid; }
+code { font-family: "DejaVu Sans Mono", monospace; }
+li { margin: 2px 0; }
+</style></head><body><h1>MINI-DECK First Build Guide</h1>
+<p><strong>Build your own laptop computer in a tough case, turn it on, and write your first Python program.</strong></p>
+<p>For builders ages 10-14 · Build with an adult helper nearby · Draft for review · Dec 24, 2026</p>
+<p>When you finish, the MINI-DECK is yours to keep and take home.</p>
+<p><img alt="Diagram 1: the parts of the screen plate, from front to back" src="img/d1_screen_stack.png" /></p>
+<h2>1. Safety first</h2>
+<p>Read these rules with your adult helper before you start.</p>
+<ol>
+<li><strong>Power off first.</strong> Before you touch any cable or wire, unplug the power supply and ask your helper to switch the battery off.</li>
+<li><strong>Hold boards by the edges.</strong> The shiny metal parts can be hurt by static electricity, like the shock you get from a doorknob. Touch a metal table leg before you pick up a board.</li>
+<li><strong>Be gentle with the battery.</strong> Never open, poke, bend or heat the battery pack. If it looks puffy, cracked or wet, or it gets very hot or smells strange, stop, step back, and tell an adult.</li>
+<li><strong>Check every plug before power on.</strong> A cable in the wrong spot can break the screen or the Pi. An adult checks the red display power cable.</li>
+<li><strong>Never force a part.</strong> If something won't go in, stop and ask for help. Flat ribbon cables break easily.</li>
+<li><strong>Screws: snug, not tight.</strong> Stop turning as soon as the screw holds.</li>
+<li><strong>Adults only:</strong> 3D printers, craft knives and cutters. Ask an adult to trim any rough edges on printed parts.</li>
+<li><strong>Adult plugs in the wall plug.</strong> Younger builders (ages 10-11) should have an adult right next to them for the cable steps.</li>
+<li><strong>Keep drinks away</strong> from the electronics.</li>
+<li><strong>Stuck? Ask.</strong> There are no silly questions.</li>
+</ol>
+<h2>2. Tools</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it's for</th>
+<th>Who uses it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Small Phillips screwdriver (cross-shaped tip, size M2.5)</td>
+<td>Bezel screws, board screws</td>
+<td>Builders</td>
+</tr>
+<tr>
+<td>Soft towel or mat</td>
+<td>Protects the screen while you work</td>
+<td>Builders</td>
+</tr>
+<tr>
+<td>Ruler</td>
+<td>Checking printed parts</td>
+<td>Helper</td>
+</tr>
+<tr>
+<td>Flush cutters or craft knife</td>
+<td>Trimming printed edges</td>
+<td>Adult only</td>
+</tr>
+<tr>
+<td>USB microSD card reader</td>
+<td>Putting Raspberry Pi OS on the card</td>
+<td>Helper, before the workshop</td>
+</tr>
+</tbody>
+</table>
+<h2>3. What's in your kit</h2>
+<p>Put a tick in the box when you find each item.</p>
+<ul>
+<li>☐ Raspberry Pi 5 board (4 GB): the computer's "brain"</li>
+<li>☐ 7" Touch Display 2 touchscreen, with a flat ribbon cable, a display power cable and 8 small M2.5 screws</li>
+<li>☐ microSD card, 128 GB (the storage), with Raspberry Pi OS already put on by your helper</li>
+<li>☐ Official USB-C power supply (45W), with its cable</li>
+<li>☐ Official Raspberry Pi keyboard (USB cable attached)</li>
+<li>☐ SunFounder PiPower 5 battery board (HAT) and battery pack: the battery that powers the Pi 5</li>
+<li>☐ Starter set: breadboard, jumper wires, red LED, 330 ohm resistor, push button</li>
+<li>☐ Harbor Freight APACHE 2800 hard case</li>
+<li>☐ 3D-printed parts: screen tray, screen bezel, 2 keyboard end caps, battery cradle, 4 cable clips, 1 cable comb</li>
+<li>☐ Optional: Heltec V3 LoRa radio, for sending messages without the internet</li>
+</ul>
+<p><strong>Words to know</strong></p>
+<ul>
+<li><strong>HAT:</strong> a small board that sits on top of the Pi. The PiPower 5 HAT is the battery board.</li>
+<li><strong>GPIO pins:</strong> the two rows of metal pins on the Pi. Wires and HATs plug onto them.</li>
+<li><strong>Ribbon cable:</strong> a flat cable that carries the picture and touch signals between the screen and the Pi.</li>
+<li><strong>Breadboard:</strong> a plastic board with holes for building circuits without soldering.</li>
+</ul>
+<h2>4. Where everything goes</h2>
+<p><img alt="Layout: the base (left) holds the keyboard, battery cradle and storage; the lid (right) holds the screen plate" src="img/layout_pair.png" /></p>
+<p>The screen plate goes in the <strong>lid</strong>. The keyboard, battery cradle and storage go in the <strong>base</strong>.</p>
+<h2>5. Assembly</h2>
+<p>Do the steps in order. Tick the box when each step is done.</p>
+<h3>Part A: Get ready</h3>
+<ol>
+<li>☐ <strong>Check your parts</strong> against the list in section 3. Tell your helper if anything is missing.</li>
+<li>☐ <strong>Check the printed parts.</strong> Look for cracks or rough edges. Try the screen in the screen tray: it should drop in easily, without pushing hard.</li>
+<li>☐ <strong>Set up your table.</strong> Lay the towel down. Open the case and lay the lid flat.</li>
+</ol>
+<h3>Part B: Screen and Pi</h3>
+<ol start="4">
+<li>☐ <strong>Lay the touchscreen face down</strong> on the towel. On the back, find two connectors: the long ribbon connector and the power connector marked <strong>J1</strong>.</li>
+<li>☐ <strong>Plug the ribbon cable into the screen.</strong> Gently lift the small plastic clip on the screen's ribbon connector. Slide in the <strong>wide</strong> end of the ribbon cable, straight. Your helper shows which way the shiny metal side faces. Press the clip closed.</li>
+<li>☐ <strong>Put the microSD card into the Pi 5.</strong> The slot is on the bottom of the Pi. Your helper shows which way the label faces. Push gently until it sits snugly.</li>
+<li>☐ <strong>Attach the Pi 5 to the back of the screen</strong> with the standoffs (small posts) and screws from the screen box, if your kit uses them. Snug, not tight.</li>
+<li>☐ <strong>Plug the ribbon cable into the Pi 5.</strong> Lift the clip on the Pi 5's display connector (next to the HDMI ports). Slide in the <strong>narrow</strong> end, straight, and close the clip.</li>
+<li>☐ <strong>Plug the display power cable into J1</strong> on the screen. Leave the other end loose for now.</li>
+</ol>
+<h3>Part C: Battery board</h3>
+<ol start="10">
+<li>☐ <strong>Put the PiPower 5 HAT on the Pi 5.</strong> Line up the HAT's socket with all the GPIO pins, then press down evenly with your thumbs on both ends.</li>
+<li>☐ <strong>Plug the battery pack cable into the HAT,</strong> the way your helper shows. If red warning lights come on, unplug it and tell an adult.</li>
+<li>☐ <strong>Connect the display power cable to the HAT.</strong> Push its three-hole plug onto the matching pins of the PiPower 5 pass-through header, with the red wire on pin 2 (5V). <strong>An adult checks this.</strong></li>
+</ol>
+<p><img alt="Diagram 2: how power and cables connect" src="img/d2_connections.png" /></p>
+<h3>Part D: Screen plate</h3>
+<ol start="13">
+<li>☐ <strong>Lower the screen tray</strong> over the back of the screen, Pi and HAT. Guide the cables out through the side openings.</li>
+<li>☐ <strong>Put the screen bezel on the front,</strong> so the screen shows through the window.</li>
+<li>☐ <strong>Screw the bezel to the tray</strong> with the 8 M2.5 screws. Start each screw with your fingers. Then snug them with the screwdriver, going across from one corner to the opposite corner.</li>
+<li>☐ <strong>Put the screen plate in the lid,</strong> the way your helper shows. Hold it in place with the case foam or the fasteners your helper prepared.</li>
+</ol>
+<h3>Part E: Base</h3>
+<ol start="17">
+<li>☐ <strong>Slide the two keyboard end caps</strong> onto the ends of the keyboard, until the little lips click over the edge.</li>
+<li>☐ <strong>Put the keyboard at the front of the base.</strong> Fix the end caps the way your helper shows (screws into the foam, zip ties, or foam blocks).</li>
+<li>☐ <strong>Put the battery pack in the battery cradle.</strong> Run a strap or zip tie through the strap slots if needed. Put the cradle behind the keyboard.</li>
+<li>☐ <strong>Plug the keyboard's USB cable into a USB port on the Pi 5.</strong> Use the cable clips or the cable comb to keep cables neat and away from the hinge.</li>
+<li>☐ <strong>Put the breadboard, jumper wires, LED, resistor and button</strong> in the storage space behind the keyboard.</li>
+</ol>
+<h3>Part F: Final check</h3>
+<ol start="22">
+<li>☐ <strong>Adult check.</strong> Your helper checks: both ribbon clips closed, red display power cable on the right pins, battery cable plugged in, no loose screws, no squashed cables.</li>
+<li>☐ <strong>Close the case slowly.</strong> If something stops it from closing, open it and look. Never force the lid.</li>
+</ol>
+<h2>6. First boot</h2>
+<ol>
+<li>Your helper plugs the power supply into the wall. Then plug the other end into the <strong>USB-C port on the PiPower 5 HAT</strong> (not the Pi). The battery lights show it is charging.</li>
+<li>If the Pi does not start by itself, press the power button on the PiPower 5.</li>
+<li>Wait for Raspberry Pi OS to load. The first start can take a few minutes.</li>
+<li>If a setup screen appears, fill it in with your helper: country, language, time zone, and a username and password you will remember.</li>
+<li><strong>Test the touchscreen:</strong> tap the menu and open a window.</li>
+<li><strong>Test the keyboard:</strong> open a text editor and type your name.</li>
+<li><strong>Test the battery:</strong> unplug the power supply. The deck should keep running. Plug it back in.</li>
+<li><strong>Shut down the right way:</strong> click the menu, then Logout, then Shutdown. Wait until the screen goes dark before you unplug anything.</li>
+</ol>
+<p><strong>If something goes wrong</strong></p>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Try this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No picture</td>
+<td>Is the power supply plugged into the HAT's USB-C port? Check both ends of the ribbon cable and both clips.</td>
+</tr>
+<tr>
+<td>Picture, but touch doesn't work</td>
+<td>Make sure the ribbon cable is pushed all the way in at both ends.</td>
+</tr>
+<tr>
+<td>Keyboard won't type</td>
+<td>Unplug the USB cable and plug it back in. Try a different USB port.</td>
+</tr>
+<tr>
+<td>Lightning bolt or low-power warning</td>
+<td>Use the official 45W power supply and tell your helper.</td>
+</tr>
+<tr>
+<td>Red battery warning lights</td>
+<td>Unplug the battery cable and tell an adult.</td>
+</tr>
+</tbody>
+</table>
+<h2>7. First project: light up an LED with a button</h2>
+<p>You will build a small circuit on the breadboard. Then you will write Python code that turns an LED on and off.</p>
+<h3>Step 1: Build the circuit (power off)</h3>
+<p><img alt="Diagram 3: breadboard wiring for the LED and button" src="img/d3_breadboard.png" /></p>
+<ol>
+<li>☐ Shut down the deck and unplug the power.</li>
+<li>☐ <strong>Ground wire:</strong> connect a jumper wire from a <strong>GND</strong> pin on the GPIO header (on the PiPower 5 pass-through header) to the blue <strong>(-)</strong> rail on the breadboard. This is the "ground" that completes the circuit.</li>
+<li>☐ <strong>LED:</strong> push the LED into the breadboard. The <strong>long leg is the + side</strong>.</li>
+<li>☐ <strong>LED to Pi:</strong> connect the row with the LED's long leg to <strong>GPIO 17</strong> with a jumper wire.</li>
+<li>☐ <strong>Resistor:</strong> connect the <strong>330 ohm resistor</strong> from the row with the LED's short leg to the blue (-) rail. The resistor protects the LED.</li>
+<li>☐ <strong>Button:</strong> put the button across the gap in the middle of the breadboard. Connect one side to <strong>GPIO 27</strong> and the other side to the blue (-) rail.</li>
+<li>☐ Ask an adult to check your wires. Then turn the power on.</li>
+</ol>
+<h3>Step 2: Make the LED blink</h3>
+<ol>
+<li>Open <strong>Thonny</strong>: click the menu, then Programming, then Thonny.</li>
+<li>Type the code below. Type carefully: capital letters, brackets and spaces all matter.</li>
+<li>Click <strong>Save</strong> and name it <code>blink.py</code>.</li>
+<li>Click the green <strong>Run</strong> button.</li>
+</ol>
+<pre><code class="language-python">from gpiozero import LED
+from time import sleep
+
+led = LED(17)
+
+for i in range(10):
+    led.on()
+    sleep(0.5)
+    led.off()
+    sleep(0.5)
+
+print(&quot;Done!&quot;)
+</code></pre>
+<p><strong>What the code means</strong></p>
+<ul>
+<li><code>from gpiozero import LED</code> lets Python control an LED.</li>
+<li><code>led = LED(17)</code> tells Python the LED is on GPIO 17.</li>
+<li><code>for i in range(10):</code> repeats the indented lines 10 times.</li>
+<li><code>sleep(0.5)</code> waits half a second.</li>
+</ul>
+<p>The LED should blink 10 times.</p>
+<h3>Step 3: Control the LED with the button</h3>
+<p>Make a new file, type this, save it as <code>button_led.py</code>, and click Run.</p>
+<pre><code class="language-python">from gpiozero import LED, Button
+from signal import pause
+
+led = LED(17)
+button = Button(27)
+
+button.when_pressed = led.on
+button.when_released = led.off
+
+print(&quot;Press the button. To stop, click Stop or press Ctrl+C.&quot;)
+pause()
+</code></pre>
+<p>Hold the button: the LED lights up. Let go: it turns off.</p>
+<h3>Challenges</h3>
+<p>Try these one at a time. Change one thing, run the code, and see what happens.</p>
+<ol>
+<li><strong>Faster blink:</strong> in <code>blink.py</code>, change <code>sleep(0.5)</code> to <code>sleep(0.1)</code>. What happens?</li>
+<li><strong>More blinks:</strong> change <code>range(10)</code> to <code>range(20)</code>.</li>
+<li><strong>Light switch:</strong> make one press turn the LED on and the next press turn it off. Hint: try <code>button.when_pressed = led.toggle</code>.</li>
+<li><strong>Counter (harder):</strong> make Python print how many times you press the button.</li>
+<li><strong>SOS (harder):</strong> make the LED blink 3 short, 3 long, 3 short.</li>
+</ol>
+<h2>8. Builder checklist</h2>
+<ul>
+<li>☐ I checked all my parts.</li>
+<li>☐ The screen, Pi and battery board are built, and an adult checked them.</li>
+<li>☐ The screen plate is screwed together and in the lid.</li>
+<li>☐ The keyboard, battery cradle and storage are in the base.</li>
+<li>☐ First boot worked. Touch and keyboard work.</li>
+<li>☐ The deck runs on battery.</li>
+<li>☐ My LED blinks, and the button turns it on.</li>
+<li>☐ I shut down the right way.</li>
+</ul>
+<p><strong>You built a computer! Nice work.</strong></p>
+<p><em>The diagrams are simple sketches to help you learn. Always check the real boards and your helper's instructions before you connect anything.</em></p></body></html>
