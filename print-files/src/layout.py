@@ -3,7 +3,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle, FancyBboxPatch, Circle
 import os
-OUT = "/workspace/cyberdeck-stem-kit/print-files/png"
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "png")
 os.makedirs(OUT, exist_ok=True)
 
 CL, CW = 301.6, 228.6

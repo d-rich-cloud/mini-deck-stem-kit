@@ -1,11 +1,12 @@
+import os
 
-import sys; sys.path.insert(0, '/workspace/cyberdeck-stem-kit/src')
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 
 d = new_doc("MINI-DECK · Kids' Cyberdeck STEM Program  ·  Draft for review", margins=(0.7, 0.7, 0.55, 0.5), base=10)
 title_block(d, "MINI-DECK · Kids' Cyberdeck STEM Program", "Help a Kid Build a Computer to Keep",
             "A free, hands-on STEM program for underserved charter and tribal schools. Students build their own MINI-DECK laptop and take it home.",
-            "Draft for review · Dec 23, 2026 · Contact: David W. Rich · [email / phone]")
+            "Draft for review · Dec 23, 2026 · Contact: via GitHub issues")
 
 H(d, "The problem", 2)
 P(d, "Underserved charter and tribal schools, including rural schools in Michigan's Upper Peninsula, often have limited access to hands-on computing and electronics. Many students only use computers as sealed boxes. Few get to open one, build one, or take one home to keep learning.")
@@ -58,12 +59,12 @@ table(d, ["Tier", "What it funds", "Amount"], [
  ["**Program Partner**", "Help grow from workshops into a full program across more schools", "$______"],
  ["**In-Kind Donor**", "Parts, filament, tools or space", "In-kind"],
 ], widths=[1.6, 4.2, 1.3], size=9.5)
-P(d, "Sponsor thank-you: a logo at the student showcase, or a name on the case (from the program proposal). [Confirm recognition options.]", size=9)
+P(d, "Sponsor thank-you: a logo at the student showcase, or a name on the case (from the program proposal).", size=9)
 
 H(d, "Grants", 2)
 P(d, "The program also applies to STEM education grants. Several funders require a nonprofit or fiscal sponsor. Current leads and deadlines are kept in the program's grant list.", size=9.5)
 
-callout(d, "Next step:", "Approve a school visit for the free assembly demo, and support the take-home kit program, contingent on funding. **[Contact details]**")
-P(d, "David W. Rich · Retired USAF Master Sergeant · [Sugar Island / Upper Peninsula, MI]", size=9.5, bold=True)
-d.save('/workspace/cyberdeck-stem-kit/MINI-DECK_Two_Page_Pitch.docx')
+callout(d, "Next step:", "Approve a school visit for the free assembly demo, and support the take-home kit program, contingent on funding.")
+P(d, "David W. Rich · Retired USAF Master Sergeant · Upper Peninsula, Michigan", size=9.5, bold=True)
+d.save(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'docs', 'MINI-DECK_Two_Page_Pitch.docx'))
 print('ok')

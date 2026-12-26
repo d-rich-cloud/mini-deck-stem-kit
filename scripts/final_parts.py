@@ -1,9 +1,10 @@
+import os
 import csv
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
-OUT = "/workspace/cyberdeck-stem-kit/"
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs") + os.sep
 PS = "https://www.pishop.us/product/"
 # part, qty, exact product, vendor, link, unit price, stock/status, default flag, alternates, notes
 rows = [

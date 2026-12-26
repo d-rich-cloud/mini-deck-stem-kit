@@ -1,5 +1,6 @@
+import os
 
-import sys; sys.path.insert(0, '/workspace/cyberdeck-stem-kit/src')
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 
 def m(x): return "$" + format(x, ",.2f")
@@ -101,5 +102,5 @@ for s in [
 ]:
   B(d, s, size=9.5)
 P(d, "Verification: every link above was opened on Dec 23, 2026 and the price was read from the vendor page. Stock is as listed that day.", size=9, color=GREY)
-d.save('/workspace/cyberdeck-stem-kit/MINI-DECK_Parts_List_and_BOM.docx')
+d.save(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'docs', 'MINI-DECK_Parts_List_and_BOM.docx'))
 print(base, starter_total, std)

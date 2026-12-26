@@ -1,5 +1,5 @@
 #!/bin/bash
-cd /workspace/cyberdeck-stem-kit/print-files
+cd "$(dirname "$0")/.."
 rm -f gcode/*
 FAST="--perimeter-speed 150 --external-perimeter-speed 100 --infill-speed 200 --solid-infill-speed 150 --top-solid-infill-speed 120 --travel-speed 300 --first-layer-speed 50"
 COMMON="--center 128,128 --bed-shape 0x0,256x0,256x256,0x256 --layer-height 0.2 --first-layer-height 0.2 --fill-density 15% --perimeters 2 --filament-diameter 1.75 --nozzle-diameter 0.4"

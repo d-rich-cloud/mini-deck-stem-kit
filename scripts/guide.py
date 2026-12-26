@@ -1,5 +1,6 @@
+import os
 
-import sys; sys.path.insert(0, '/workspace/cyberdeck-stem-kit/src')
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 
 
@@ -209,5 +210,5 @@ P(d, "**Mission:** make a \"Cyber Defender\" card with your top three rules and 
 
 H(d, "Take-home quick start", 1)
 checkbox_lines(d, ["Charge the battery before your first trip: plug the power supply into the PiPower 5 until all four battery lights are on.", "Set up home Wi-Fi with a parent or guardian.", "Shut down from the menu before unplugging.", "Keep the deck dry and away from heat.", "Stuck? Use the troubleshooting table, then ask a parent or guardian. The program presenter supports setup after you take your deck home."], size=10.5)
-d.save('/workspace/cyberdeck-stem-kit/MINI-DECK_Build_Guide.docx')
+d.save(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'docs', 'MINI-DECK_Build_Guide.docx'))
 print('ok')

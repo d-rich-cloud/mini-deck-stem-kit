@@ -2,8 +2,9 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle, FancyBboxPatch, FancyArrowPatch, Circle
-OUT = "/workspace/cyberdeck-stem-kit/build-guide/img"
-import os; os.makedirs(OUT, exist_ok=True)
+import os
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "img")
+os.makedirs(OUT, exist_ok=True)
 
 def box(ax, x, y, w, h, fc, label, fs=9, ec="black"):
     ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.02,rounding_size=0.08", fc=fc, ec=ec, lw=1.2))

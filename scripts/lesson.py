@@ -1,5 +1,6 @@
+import os
 
-import sys; sys.path.insert(0, '/workspace/cyberdeck-stem-kit/src')
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 
 d = new_doc("MINI-DECK STEM Program  ·  Workshop & Lesson Plan  ·  Draft for review")
@@ -201,5 +202,5 @@ for m in ["**MINI-DECK Build Guide**: step-by-step assembly, software setup, tro
           "**Two-Page Pitch**: for grants and business sponsors."]:
   B(d, m)
 P(d, "Prepared for David W. Rich, retired USAF Master Sergeant. Draft: nothing in this kit has been sent to any school, funder or sponsor.", size=9, color=GREY)
-d.save('/workspace/cyberdeck-stem-kit/MINI-DECK_Workshop_and_Lesson_Plan.docx')
+d.save(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'docs', 'MINI-DECK_Workshop_and_Lesson_Plan.docx'))
 print("ok")

@@ -10,7 +10,7 @@ For builders ages 10-14 · Build with an adult helper nearby · Draft for review
 
 When you finish, the MINI-DECK is yours to keep and take home.
 
-![Diagram 1: the parts of the screen plate, from front to back](img/d1_screen_stack.png)
+![Diagram 1: the parts of the screen plate, from front to back](img/d1_screen_stack.svg)
 
 ## 1. Safety first
 
@@ -61,7 +61,7 @@ Put a tick in the box when you find each item.
 
 ## 4. Where everything goes
 
-![Layout: the base (left) holds the keyboard, battery cradle and storage; the lid (right) holds the screen plate](img/layout_pair.png)
+![Layout: the base (left) holds the keyboard, battery cradle and storage; the lid (right) holds the screen plate](img/layout_pair.svg)
 
 The screen plate goes in the **lid**. The keyboard, battery cradle and storage go in the **base**.
 
@@ -90,7 +90,7 @@ Do the steps in order. Tick the box when each step is done.
 11. ☐ **Plug the battery pack cable into the HAT,** the way your helper shows. If red warning lights come on, unplug it and tell an adult.
 12. ☐ **Connect the display power cable to the HAT.** Push its three-hole plug onto the matching pins of the PiPower 5 pass-through header, with the red wire on pin 2 (5V). **An adult checks this.**
 
-![Diagram 2: how power and cables connect](img/d2_connections.png)
+![Diagram 2: how power and cables connect](img/d2_connections.svg)
 
 ### Part D: Screen plate
 
@@ -139,7 +139,7 @@ You will build a small circuit on the breadboard. Then you will write Python cod
 
 ### Step 1: Build the circuit (power off)
 
-![Diagram 3: breadboard wiring for the LED and button](img/d3_breadboard.png)
+![Diagram 3: breadboard wiring for the LED and button](img/d3_breadboard.svg)
 
 1. ☐ Shut down the deck and unplug the power.
 2. ☐ **Ground wire:** connect a jumper wire from a **GND** pin on the GPIO header (on the PiPower 5 pass-through header) to the blue **(-)** rail on the breadboard. This is the "ground" that completes the circuit.

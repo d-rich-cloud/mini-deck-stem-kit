@@ -50,4 +50,6 @@ The GitHub upload tool accepts text only, so those files are stored as base64 te
 python3 scripts/restore-binary-assets.py
 ```
 
-The generator scripts still point to the original working folder on my computer, so their output paths need changing before rerunning them elsewhere.
+The assembly diagrams in the build guide are also included as SVG copies (`build-guide/img/*.svg`), so they show on GitHub without running the restore script.
+
+The generator scripts use paths relative to this repository and write their output to `docs/`.
